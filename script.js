@@ -43,7 +43,7 @@ function search(){
             part: 'snippet,id',
             q:q,
             type:'video',
-            key:'AIzaSyCvk3NNMQASZgFkCNxIp9jH-18o0PXhDUo'},
+            key:'YOUR_API_KEY'},
             function(data){
                 var nextPageToken=data.nextPageToken;
                 var prevPageToken=data.prevPagetoken;
@@ -79,7 +79,7 @@ function nextpage(){
             q:q,
             pageToken:token,
             type:'video',
-            key:'AIzaSyCvk3NNMQASZgFkCNxIp9jH-18o0PXhDUo'},
+            key:'YOUR_API_KEY'},
         function(data){
             var nextPageToken=data.nextPageToken;
             var prevPageToken=data.prevPagetoken;
@@ -115,7 +115,7 @@ function prevpage(){
             q:q,
             pageToken:token,
             type:'video',
-            key:'AIzaSyBHm3FrtZ8CoScVKyc_Cbn4HYJhvN-9Ktg'},
+            key:'YOUR_API_KEY'},
         function(data){
             var nextPageToken=data.nextPageToken;
             var prevPageToken=data.prevPagetoken;
